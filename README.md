@@ -4,6 +4,10 @@ An n8n workflow template for automated lead intake from Gmail and REST webhooks.
 
 The workflow receives an email or webhook payload, normalizes the input, classifies the message with an LLM, extracts structured lead fields, routes qualified leads, sends a Telegram notification, and logs the result to Google Sheets.
 
+## Video Walkthrough
+
+Watch the project demo on YouTube: [Lead Intake Automation](https://www.youtube.com/watch?v=RIEEbG8AsfQ)
+
 ## What It Shows
 
 - Gmail Trigger for new unread emails
